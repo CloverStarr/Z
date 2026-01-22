@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fake Social Media</title>
+<style>
+  body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 1.2em;
+    position: sticky;
+    top: 0;
+  }
+  main {
+    padding: 10px;
+  }
+  button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    font-size: 1em;
+    border-radius: 5px;
+    margin: 10px 0;
+  }
+  form {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  input, select {
+    padding: 10px;
+    font-size: 1em;
+    width: 100%;
+  }
+</style>
+</head>
+<body>
+<header>
+  My Fake Social Media
+</header>
+<main>
+  <button id="newPostBtn">Create New Post</button>
+
+  <form id="postForm">
+    <input type="text" placeholder="Post Title" id="postTitle">
+    <input type="text" placeholder="Image URL" id="postImage">
+    <select id="postAuthor">
+      <option value="Character1">Character1</option>
+      <option value="Character2">Character2</option>
+      <option value="Character3">Character3</option>
+    </select>
+    <input type="number" placeholder="Likes" id="postLikes" min="0">
+    <button type="button" id="submitPost">Submit Post</button>
+  </form>
+</main>
+
+<script>
+  const newPostBtn = document.getElementById('newPostBtn');
+  const postForm = document.getElementById('postForm');
+
+  newPostBtn.addEventListener('click', () => {
+    postForm.style.display = postForm.style.display === 'flex' ? 'none' : 'flex';
+    postForm.style.flexDirection = 'column';
+  });
+</script>
+</body>
+</html>
